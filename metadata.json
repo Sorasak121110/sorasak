@@ -1,0 +1,6 @@
+{
+  "name": "FLOOD CITY 3D : ภารกิจวิศวกรพิชิตน้ำท่วม",
+  "description": "เกม 3 มิติเชิงวิศวกรรมการแก้ไขปัญหาน้ำท่วมขังบนถนนเมื่อฝนตกหนัก ออกแบบระบบระบายน้ำ ติดตั้งอุปกรณ์ และทดสอบการทำงานแบบเรียลไทม์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
